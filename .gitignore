@@ -1,0 +1,47 @@
+
+# Build Output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio Cache
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Generated Files
+*.cache
+*.log
+
+# NuGet Packages
+packages/
+*.nupkg
+*.snupkg
+
+# Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# .NET Publish Output
+publish/
+artifacts/
+
+# IDE Files
+.idea/
+.vscode/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp

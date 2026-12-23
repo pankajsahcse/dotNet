@@ -1,8 +1,0 @@
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\bin\Debug\01_Demo1.exe.config
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\bin\Debug\01_Demo1.exe
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\bin\Debug\01_Demo1.pdb
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\obj\Debug\01_Demo1.csproj.AssemblyReference.cache
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\obj\Debug\01_Demo1.csproj.CoreCompileInputs.cache
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\obj\Debug\01_Demo1.exe
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\obj\Debug\01_Demo1.pdb
-D:\CDAC\dotNet\CSharpSolution\01_Demo1\obj\Debug\01_Demo1.exe.config
