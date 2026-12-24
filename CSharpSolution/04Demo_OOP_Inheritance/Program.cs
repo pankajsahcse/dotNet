@@ -43,7 +43,7 @@
 
         public override void Greet(string name)
         {
-            base.Greet(name);
+            Console.WriteLine($"hey there ! How are you {name}");
         }
 
         public override void Foo()
