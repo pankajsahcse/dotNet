@@ -13,69 +13,76 @@
                 string ip = Console.ReadLine();
                 int dbChoice = Convert.ToInt32(ip);
 
-                switch (dbChoice)
+
+                DatabaseFactory factory = new DatabaseFactory();
+                IDatabase someDbObject =  factory.GetSomeDatabase(dbChoice);
+
+                Console.WriteLine("Enter choice of dbOperations: 1. Insert, 2. Update, 3. Delete");
+                int opChoice = Convert.ToInt32(Console.ReadLine());
+
+                switch (opChoice)
                 {
                     case 1:
-                        MySqlServer mysql = new MySqlServer();
-
-                        Console.WriteLine("Enter choice of dbOperations: 1. Insert, 2. Update, 3. Delete");
-                        int opChoice = Convert.ToInt32(Console.ReadLine());
-                        switch (opChoice)
-                        {
-                            case 1:
-                                mysql.Insert();
-                                break;
-                            case 2:
-                                mysql.Update();
-                                break;
-                            case 3:
-                                mysql.Delete();
-                                break;
-                            default:
-                                Console.WriteLine("Invalid Db operation choice");
-                                break;
-                        }
-
+                        someDbObject.Insert();
                         break;
                     case 2:
-                        OracleServer oracle = new OracleServer();
-
-                        Console.WriteLine("Enter choice of dbOperations: 1. Insert, 2. Update, 3. Delete");
-                        int opChoice2 = Convert.ToInt32(Console.ReadLine());
-                        switch (opChoice2)
-                        {
-                            case 1:
-                                oracle.Insert();
-                                break;
-                            case 2:
-                                oracle.Update();
-                                break;
-                            case 3:
-                                oracle.Delete();
-                                break;
-                            default:
-                                Console.WriteLine("Invalid Db operation choice");
-                                break;
-                        }
+                        someDbObject.Update();
+                        break;
+                    case 3:
+                        someDbObject.Delete();
                         break;
                     default:
-                        Console.WriteLine("Invalid database choice!");
+                        Console.WriteLine("Invalid Db operation choice");
                         break;
                 }
 
-                Console.WriteLine("Do you want to continue ? y/n");
-                string ynChoice = Console.ReadLine().ToLower();
 
+
+                Console.WriteLine("Do you want to continue? y/n: ");
+                string ynChoice = Console.ReadLine().ToLower();// y/n
                 if (ynChoice == "n")
                 {
                     break;
                 }
+
             }
         }
     }
 
+
+
+    public interface IDatabase
+    {
+        void Insert();
+        void Update();
+        void Delete();
+    }
+
+
+    public class DatabaseFactory
+    {
+        public IDatabase GetSomeDatabase(int op)
+        {
+            IDatabase obj = null;
+            switch (op)
+            {
+                case 1:
+                    obj = new MySqlServer();
+                    break;
+                case 2:
+                    obj = new OracleServer();
+                    break;
+              
+                default:
+                    Console.WriteLine("Invalid Db choice!");
+                    break;
+            }
+            return obj;
+        }
+    }
+
     // Single Responsibilty Principle (SRP) : Logic
-    public class MySqlServer
+    public class MySqlServer : IDatabase
     {
         public void Insert()
         {
@@ -94,7 +101,7 @@
         }
     }
 
-    public class OracleServer // Logic
+    public class OracleServer  : IDatabase
     {
         public void Insert()
         {
