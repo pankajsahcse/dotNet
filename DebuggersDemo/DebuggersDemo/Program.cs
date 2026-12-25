@@ -23,7 +23,7 @@
 
         static void Mul(int a, int b)
         {
-            int c = a + b;
+            int c = a * b;
             Console.WriteLine("Mul is " + c);
         }
 
