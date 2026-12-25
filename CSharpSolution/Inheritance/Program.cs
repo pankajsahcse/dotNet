@@ -27,7 +27,7 @@
         {
             Console.WriteLine("Greet From Parent");
         }
-        public void Show()
+        public virtual void Show()
         {
             Console.WriteLine("Parent Show");
         }
@@ -39,7 +39,7 @@
         {
             Console.WriteLine("Greet From Child");
         }
-        public new void Show()
+        public override void Show()
         {
             Console.WriteLine("Child Show");
         }
