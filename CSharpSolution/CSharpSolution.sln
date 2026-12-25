@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "String_Number_Interpolatoin
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06Demo_Logger", "06Demo_Logger\06Demo_Logger.csproj", "{2130D2E6-DDBF-404B-804C-E52829929067}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Demo_Property(Setter_Getter)", "07Demo_Property(Setter_Getter)\07Demo_Property(Setter_Getter).csproj", "{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{2130D2E6-DDBF-404B-804C-E52829929067}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2130D2E6-DDBF-404B-804C-E52829929067}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2130D2E6-DDBF-404B-804C-E52829929067}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
