@@ -12,6 +12,11 @@
             md1.Invoke(); // 1st Way to call Delegate
             MyDelegate md2 = new MyDelegate(Show2);
             md2(); // 2nd Way to call Delegate
+
+            MyDelegate2 md3 = new MyDelegate2(Greet);
+            md3("Robin");
+
+            Greet("Pankaj"); // Without Delegate Call
         }
         static void Show()
         {
@@ -20,6 +25,11 @@
         static void Show2()
         {
             Console.WriteLine("Say Hello2 MyDelegate");
+        }
+
+        static void Greet(string name)
+        {
+            Console.WriteLine($"Namastey {name} ");
         }
 
     }
