@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.13.12514.329 stable
+VisualStudioVersion = 18.13.12514.329
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02Demo_DotNetCoreTemplate", "02Demo_DotNetCoreTemplate\02Demo_DotNetCoreTemplate.csproj", "{1340BF2F-3AAB-42DC-B612-63FE205C750E}"
 EndProject
@@ -20,6 +20,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Demo_Property(Setter_Getter)", "07Demo_Property(Setter_Getter)\07Demo_Property(Setter_Getter).csproj", "{7B7DB8A4-B8ED-4E4A-AF56-C106F33E9718}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08Demo_OOP(Sealed)", "08Demo_OOP(Sealed)\08Demo_OOP(Sealed).csproj", "{70A2EDB4-715C-4E5B-B0EB-5FA7EFCA4A3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09Demo_Interface", "09Demo_Interface\09Demo_Interface.csproj", "{ACFB8A46-CEAD-4647-9955-B827EC6B0894}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -63,6 +65,10 @@ Global
 		{70A2EDB4-715C-4E5B-B0EB-5FA7EFCA4A3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{70A2EDB4-715C-4E5B-B0EB-5FA7EFCA4A3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{70A2EDB4-715C-4E5B-B0EB-5FA7EFCA4A3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
