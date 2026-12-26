@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08Demo_OOP(Sealed)", "08Dem
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09Demo_Interface", "09Demo_Interface\09Demo_Interface.csproj", "{ACFB8A46-CEAD-4647-9955-B827EC6B0894}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10Demo_Delegates", "10Demo_Delegates\10Demo_Delegates.csproj", "{C648B803-1D6C-49FD-96BF-C7AB1A6811A3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +71,10 @@ Global
 		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ACFB8A46-CEAD-4647-9955-B827EC6B0894}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C648B803-1D6C-49FD-96BF-C7AB1A6811A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C648B803-1D6C-49FD-96BF-C7AB1A6811A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C648B803-1D6C-49FD-96BF-C7AB1A6811A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C648B803-1D6C-49FD-96BF-C7AB1A6811A3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
