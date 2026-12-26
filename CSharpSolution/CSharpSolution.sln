@@ -29,6 +29,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DLLFile_ofCMathlib", "DLLFi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DLL_File_UseMYAPP", "DLL_File_UseMYAPP\DLL_File_UseMYAPP.csproj", "{24F73F7F-FD75-4996-AB7F-EB048A8B614A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notepad", "Notepad\Notepad.csproj", "{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -87,6 +89,10 @@ Global
 		{24F73F7F-FD75-4996-AB7F-EB048A8B614A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{24F73F7F-FD75-4996-AB7F-EB048A8B614A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{24F73F7F-FD75-4996-AB7F-EB048A8B614A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
