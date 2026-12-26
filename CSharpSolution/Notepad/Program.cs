@@ -1,21 +1,38 @@
 ﻿
+// Customer Requirement - Hme German and Spanish Bhi chahiye NotePad me
 namespace Notepad
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Notepad notepad = new Notepad();
+            Notepad notepad1 = new Notepad(null);
 
-            notepad.Cut();
-            notepad.Copy();
-            notepad.Paste();
-            notepad.DoSpellCheck();
+            notepad1.Cut();
+            notepad1.Copy();
+            notepad1.Paste();
+            notepad1.DoSpellCheck();
+
+            Console.WriteLine("----------------");
+
+            Notepad notepad2 = new Notepad("gr");
+            notepad2.DoSpellCheck();
+
+            Console.WriteLine("----------------");
+
+            Notepad notepad3 = new Notepad("sp");
+            notepad3.DoSpellCheck();
         }
     }
 
     public class Notepad
     {
+        private string _lang;
+
+        public Notepad(string lang)
+        {
+            _lang = lang;
+        }
         public void Cut()
         {
             Console.WriteLine("Cut operation performed!");
@@ -33,7 +50,22 @@ namespace Notepad
 
         public void DoSpellCheck()
         {
-            Console.WriteLine("English Spell Checking done!");
+            if (_lang == null || _lang == "en")
+            {
+                Console.WriteLine("English Spell Checking done!");
+            }
+            else if (_lang == "gr")
+            {
+                Console.WriteLine("German Spell Checking done!");
+            }
+            else if (_lang == "sp")
+            {
+                Console.WriteLine("Spanish Spell Checking done!");
+            }
+            else
+            {
+                Console.WriteLine("Language not supported!");
+            }
         }
     }
 }
