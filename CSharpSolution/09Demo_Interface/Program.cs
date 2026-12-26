@@ -17,8 +17,11 @@
             Console.WriteLine($"Add = {xObj.Add(5, 10)}, Sub = {xObj.Sub(30, 5)}");
 
             IY yObj = new CMath();
-            Console.WriteLine($"Add = {yObj.Add(5, 10)}, Mul = {yObj.Mult(5, 10)} "); 
+            Console.WriteLine($"Add = {yObj.Add(5, 10)}, Mul = {yObj.Mult(5, 10)} ");
             #endregion
+
+            Logger obj = new CMath();
+            obj.Log("Hey Message from logger");
 
         }
     }
@@ -32,6 +35,14 @@
     {
         int Add(int x, int y);
         int Mult(int x, int y);
+    }
+
+    public interface Logger
+    {
+        public void Log(string message) // Class ki marzi implement change kare ya na kare
+        {
+            Console.WriteLine($"Logger : log is {message}");
+        }
     }
 
     #region  Implicit way of Implementation 
@@ -54,7 +65,7 @@
     //} 
     #endregion
 
-    public class CMath : IX, IY
+    public class CMath : IX, IY, Logger
     {
         int IY.Add(int x, int y)
         {
@@ -74,6 +85,11 @@
         int IX.Sub(int x, int y)
         {
             return x - y;
+        }
+
+        void Logger.Log(string message)   // Becouse this is non-static method
+        {
+            Console.WriteLine($"CMath : Log - {message}");
         }
     }
 
