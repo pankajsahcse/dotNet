@@ -1,12 +1,15 @@
 ﻿
-// Customer Requirement - Hme German and Spanish Bhi chahiye NotePad me
+// Customer Requirement - Hme German and Spanish Bhi chahiye NotePad me - copy2 
+// Now user want to add Hindi support and French, japanes then else me modify krna parega :- Open/Closed Principle ka violation hai.
+// Jo ki SOLID Principle ki O ki Rule Se Solve hoga : 
 namespace Notepad
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Notepad notepad1 = new Notepad(null);
+            ISpellCheck english = new EnglishSpellChecker();
+            Notepad notepad1 = new Notepad(english);
 
             notepad1.Cut();
             notepad1.Copy();
@@ -15,23 +18,30 @@ namespace Notepad
 
             Console.WriteLine("----------------");
 
-            Notepad notepad2 = new Notepad("gr");
+            ISpellCheck german = new GermanSpellChecker();
+            Notepad notepad2 = new Notepad(german);
             notepad2.DoSpellCheck();
 
             Console.WriteLine("----------------");
 
-            Notepad notepad3 = new Notepad("sp");
+            ISpellCheck spanish = new SpanishSpellChecker();
+            Notepad notepad3 = new Notepad(spanish);
             notepad3.DoSpellCheck();
         }
     }
 
+    public interface ISpellCheck
+    {
+        void SpellCheck();
+    }
+
     public class Notepad
     {
-        private string _lang;
+        private ISpellCheck _checker;
 
-        public Notepad(string lang)
+        public Notepad(ISpellCheck checker)
         {
-            _lang = lang;
+            _checker = checker;
         }
         public void Cut()
         {
@@ -50,22 +60,31 @@ namespace Notepad
 
         public void DoSpellCheck()
         {
-            if (_lang == null || _lang == "en")
-            {
-                Console.WriteLine("English Spell Checking done!");
-            }
-            else if (_lang == "gr")
-            {
-                Console.WriteLine("German Spell Checking done!");
-            }
-            else if (_lang == "sp")
-            {
-                Console.WriteLine("Spanish Spell Checking done!");
-            }
-            else
-            {
-                Console.WriteLine("Language not supported!");
-            }
+            _checker.SpellCheck();
+        }
+    }
+
+    public class EnglishSpellChecker : ISpellCheck
+    {
+        public void SpellCheck()
+        {
+            Console.WriteLine("English Spell Checking done!");
+        }
+    }
+
+    public class GermanSpellChecker : ISpellCheck
+    {
+        public void SpellCheck()
+        {
+            Console.WriteLine("German Spell Checking done!");
+        }
+    }
+
+    public class SpanishSpellChecker : ISpellCheck
+    {
+        public void SpellCheck()
+        {
+            Console.WriteLine("Spanish Spell Checking done!");
         }
     }
 }
