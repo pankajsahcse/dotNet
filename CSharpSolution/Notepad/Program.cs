@@ -27,6 +27,25 @@ namespace Notepad
             ISpellCheck spanish = new SpanishSpellChecker();
             Notepad notepad3 = new Notepad(spanish);
             notepad3.DoSpellCheck();
+
+            Console.WriteLine("----------------");
+
+            ISpellCheck hindiChecker = new HindiSpellChecker();
+
+            Notepad hindiNotepad = new Notepad(hindiChecker);
+
+            hindiNotepad.Cut();
+            hindiNotepad.Copy();
+            hindiNotepad.Paste();
+            hindiNotepad.DoSpellCheck();
+
+            Console.WriteLine("----------------");
+
+            ISpellCheck klingonChecker = new KlingonSpellChecker();
+
+            Notepad klingonNotepad = new Notepad(klingonChecker);
+
+            klingonNotepad.DoSpellCheck();
         }
     }
 
@@ -85,6 +104,22 @@ namespace Notepad
         public void SpellCheck()
         {
             Console.WriteLine("Spanish Spell Checking done!");
+        }
+    }
+
+    public class HindiSpellChecker : ISpellCheck
+    {
+        public void SpellCheck()
+        {
+            Console.WriteLine("Hindi Spell Checking done!");
+        }
+    }
+
+    public class KlingonSpellChecker : ISpellCheck
+    {
+        public void SpellCheck()
+        {
+            Console.WriteLine("Klingon Spell Checking done!");
         }
     }
 }
