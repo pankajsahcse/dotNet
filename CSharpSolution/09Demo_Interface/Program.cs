@@ -7,7 +7,19 @@
             #region  Implicit way of Implementation 
             //CMath cmath = new CMath();
             // Console.WriteLine($"Add : = {cmath.Add(5, 10)}, Sub : = {cmath.Sub(10,5)}, Mult : = {cmath.Mult(5,10)}");
-            # endregion
+            #endregion
+
+
+            #region Explicit way of Implementation 
+            CMath cmath = new CMath();
+
+            IX xObj = new CMath();
+            Console.WriteLine($"Add = {xObj.Add(5, 10)}, Sub = {xObj.Sub(30, 5)}");
+
+            IY yObj = new CMath();
+            Console.WriteLine($"Add = {yObj.Add(5, 10)}, Mul = {yObj.Mult(5, 10)} "); 
+            #endregion
+
         }
     }
 
@@ -41,6 +53,29 @@
     //    }
     //} 
     #endregion
+
+    public class CMath : IX, IY
+    {
+        int IY.Add(int x, int y)
+        {
+            return x + y + 100;
+        }
+
+        int IX.Add(int x, int y)
+        {
+            return x + y;
+        }
+
+        int IY.Mult(int x, int y)
+        {
+           return x * y;
+        }
+
+        int IX.Sub(int x, int y)
+        {
+            return x - y;
+        }
+    }
 
 
 }
