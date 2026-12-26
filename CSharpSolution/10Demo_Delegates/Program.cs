@@ -4,6 +4,7 @@
     // Delegate - Type safe function/method pointer
     public delegate void MyDelegate();
     public delegate void MyDelegate2(string name);
+    public delegate void MyDelegate3(int id);
     internal class Program
     {
         static void Main(string[] args)
@@ -17,6 +18,19 @@
             md3("Robin");
 
             Greet("Pankaj"); // Without Delegate Call
+
+
+            MyClass obj = new MyClass();
+
+            MyDelegate md4 = new MyDelegate(obj.Foo);
+            md4();
+
+            MyDelegate3 md5 = new MyDelegate3(obj.Bar);
+            md5(111);
+
+            MyDelegate md6 = new MyDelegate(MyClass.Welcome);
+            md6();
+
         }
         static void Show()
         {
@@ -32,5 +46,22 @@
             Console.WriteLine($"Namastey {name} ");
         }
 
+    }
+
+    public class MyClass
+    {
+        public void Foo()
+        {
+            Console.WriteLine("Foo method from MyClass");
+        }
+        public void Bar(int id)
+        {
+            Console.WriteLine($"Id : {id}");
+        }
+
+        public static void Welcome()
+        {
+            Console.WriteLine("Welcome");
+        }
     }
 }
