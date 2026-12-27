@@ -10,12 +10,10 @@ namespace _08Demo_Logger
             while (true)
             {
                 Console.WriteLine("Enter your Database choice: 1. MySql, 2. Oracle, 3. MS Sql");
-
                 int dbChoice = Convert.ToInt32(Console.ReadLine());
 
                 DatabaseFactory factory = new DatabaseFactory();
-
-                IDatabase someDbObject = factory.GetSomeDatabase(dbChoice);
+                Database someDbObject = factory.GetSomeDatabase(dbChoice);
 
                 if (someDbObject == null)
                 {
@@ -24,7 +22,6 @@ namespace _08Demo_Logger
                 else
                 {
                     Console.WriteLine("Enter choice of dbOperations: 1. Insert, 2. Update, 3. Delete");
-
                     int opChoice = Convert.ToInt32(Console.ReadLine());
 
                     switch (opChoice)
@@ -60,19 +57,44 @@ namespace _08Demo_Logger
     }
 
     // Interface
-    public interface IDatabase
+    public abstract class Database
     {
-        void Insert();
-        void Update();
-        void Delete();
+        protected abstract void DoInsert();
+        protected abstract void DoUpdate();
+        protected abstract void DoDelete();
+        protected abstract string GetDatabaseName();
+
+        public Logger _logger = null;
+        public Database()
+        {
+            _logger = Logger.GetLogger();
+        }
+
+        public void Insert()
+        {
+            DoInsert();
+            _logger.Log($"Insert ops done with {GetDatabaseName()}");
+        }
+
+        public void Update()
+        {
+            DoUpdate();
+            _logger.Log($"Update ops done with {GetDatabaseName()}");
+        }
+
+        public void Delete()
+        {
+            DoDelete();
+            _logger.Log($"Delete ops done with {GetDatabaseName()}");
+        }
     }
 
-    // Factory Design Pattern
+    // Factory Design Pattern : Object producing factories
     public class DatabaseFactory
     {
-        public IDatabase GetSomeDatabase(int op)
+        public Database GetSomeDatabase(int op)
         {
-            IDatabase obj = null;
+            Database obj = null;
 
             switch (op)
             {
@@ -98,89 +120,77 @@ namespace _08Demo_Logger
     }
 
     // MySQL Database
-    public class MySqlServer : IDatabase
+    public class MySqlServer : Database
     {
-        private Logger _logger = null;
-
-        public MySqlServer()
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "MY Sql Server";
+        }
+        protected override void DoInsert()
+        {
+            //code here...
+            Console.WriteLine("Insert done in My Sql Db.");
         }
 
-        public void Insert()
+        protected override void DoUpdate()
         {
-            Console.WriteLine("Insert done in MySql Db.");
-            _logger.Log("Insert ops done with MySql Server");
+            //code here...
+            Console.WriteLine("Update done in  My Sql Db.");
         }
-
-        public void Update()
+        protected override void DoDelete()
         {
-            Console.WriteLine("Update done in MySql Db.");
-            _logger.Log("Update ops done with MySql Server");
-        }
-
-        public void Delete()
-        {
-            Console.WriteLine("Delete done in MySql Db.");
-            _logger.Log("Delete ops done with MySql Server");
+            //code here...
+            Console.WriteLine("Delete done in  My Sql Db.");
         }
     }
 
     // Oracle Database
-    public class OracleServer : IDatabase
+    public class OracleServer : Database
     {
-        private Logger _logger = null;
-
-        public OracleServer()
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "Oracle Server";
         }
-
-        public void Insert()
+        protected override void DoInsert()
         {
+            //code here...
             Console.WriteLine("Insert done in Oracle Db.");
-            _logger.Log("Insert ops done with Oracle Server");
         }
 
-        public void Update()
+        protected override void DoUpdate()
         {
-            Console.WriteLine("Update done in Oracle Db.");
-            _logger.Log("Update ops done with Oracle Server");
+            //code here...
+            Console.WriteLine("Update done in  Oracle Db.");
         }
-
-        public void Delete()
+        protected override void DoDelete()
         {
-            Console.WriteLine("Delete done in Oracle Db.");
-            _logger.Log("Delete ops done with Oracle Server");
+            //code here...
+            Console.WriteLine("Delete done in  Oracle Db.");
         }
     }
 
     // MS SQL Database
-    public class MSSqlServer : IDatabase
+    public class MSSqlServer : Database
     {
-        private Logger _logger = null;
-
-        public MSSqlServer()
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "MS SqlServer";
+        }
+        protected override void DoInsert()
+        {
+            //code here...
+            Console.WriteLine("Insert done in MSSql Db.");
         }
 
-        public void Insert()
+        protected override void DoUpdate()
         {
-            Console.WriteLine("Insert done in MS Sql Db.");
-            _logger.Log("Insert ops done with MS Sql Server");
+            //code here...
+            Console.WriteLine("Update done in  MSSql Db.");
         }
-
-        public void Update()
+        protected override void DoDelete()
         {
-            Console.WriteLine("Update done in MS Sql Db.");
-            _logger.Log("Update ops done with MS Sql Server");
-        }
-
-        public void Delete()
-        {
-            Console.WriteLine("Delete done in MS Sql Db.");
-            _logger.Log("Delete ops done with MS Sql Server");
+            //code here...
+            Console.WriteLine("Delete done in  MSSql Db.");
         }
     }
 
