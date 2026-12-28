@@ -1,118 +1,121 @@
-﻿namespace _14Demo_Collections
+﻿using System.Collections;
+
+namespace _14Demo_Collections
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            #region int[] 
-            //int[] numbers = new int[4];
-            //numbers[0] = 10;
-            //numbers[1] = 20;
-            //numbers[2] = 30;
-            //numbers[3] = 40;
-
-            //for (int i = 0; i < numbers.Length; i++)
-            //{
-            //    Console.WriteLine(numbers[i].ToString());
-            //}
-            #endregion
-
-            //Console.WriteLine("\n---------------------\n");
-
-            #region string [] 
-            //string[] names = new string[4];
-            //names[0] = "Tom";
-            //names[1] = "John";
-            //names[2] = "Alice";
-            //names[3] = "David";
-            //for (int i = 0; i < names.Length; i++)
-            //{
-            //    Console.WriteLine(names[i]);
-            //}
-            #endregion
-
-            #region Objects
             Emp emp = new Emp();
-            emp.Id = 1;
-            emp.Name = "Pankaj";
+            emp.Id = 11;
+            emp.Name = "Hugh Jackman";
             emp.Address = "NYC";
 
             Books book = new Books();
-            book.Author = "A Suitable Boy";
-            book.Title = " Vikram Seth";
+            book.Author = "Amish";
+            book.Title = "Immortals of Meluha";
 
-            //// Boxing: Converting values types into reference types
-            //// Type-casting: converting reference to reference types.
-            //// Unboxing: Converting reference types agian back to value types.
+            Console.WriteLine("---------- ArrayList ----------");
 
-            object[] objArr = new object[6];
-            objArr[0] = 1234; // Boxing
-            objArr[1] = "something"; // Type - casting
-            objArr[2] = true; // Boxing
-            objArr[3] = emp; // Type - casting
-            objArr[4] = book; // Type - casting
-            objArr[5] = 23.3456; // Boxing
+            #region ArrayList 
+            ArrayList arr = new ArrayList();
+            arr.Add(11); // Boxing
+            arr.Add(23.45); // Boxing
+            arr.Add(true); // Boxing
+            arr.Add(emp); // Type- casting
+            arr.Add(book); // Type- casting
 
-            for (int i = 0; i < objArr.Length; i++)
+            for (int i = 0; i < arr.Count; i++)
             {
-                //Console.WriteLine(objArr[i]);  // this will not do type casting emp and book
-
-                object obj = objArr[i];
-
-                //if(obj.GetType().ToString() == "System.Int32")
-                //{
-                //    int x = Convert.ToInt32(obj);
-                //    Console.WriteLine($"Int :{x}");
-                //}
-
-                if (obj is int)
-                {
-                    int x = Convert.ToInt32(obj);
-                    Console.WriteLine($"Int :{x}");
-                }
-                //    //if(obj.GetType().ToString() == "System.Int32")
-                //    //if (obj.GetType().ToString() == "System.Boolean")
-                //    //if (obj.GetType().ToString() == "System.Double")
-                //    //if (obj.GetType().ToString() == "System.String")
-                //    //if (obj.GetType().ToString() == "_19Demo_Collections.Emp")
-                //    //if (obj.GetType().ToString() == "_19Demo_Collections.Books")
-
-                if (obj is bool)
-                {
-                    bool b = Convert.ToBoolean(obj);
-                    Console.WriteLine($"Boolean : {b}");
-                }
-
-                if (obj is double)
+                if (arr[i] is int)
                 {
                     // Unboxing
-                    double d = Convert.ToDouble(obj);
-                    Console.WriteLine($"Double {d}");
+                    int x = Convert.ToInt32(arr[i]);
+                    Console.WriteLine(x);
                 }
-
-                if (obj is string)
+                if (arr[i] is double)
                 {
-                    string s = Convert.ToString(obj);
-                    Console.WriteLine($"String {s}");
+                    // unboxing
+                    double d = Convert.ToDouble(arr[i]);
+                    Console.WriteLine(d);
                 }
-
-                if (obj is Emp)
+                if (arr[i] is bool)
                 {
-                    Emp e = obj as Emp;
+                    // unboxing
+                    bool b = Convert.ToBoolean(arr[i]);
+                    Console.WriteLine(b);
+                }
+                if (arr[i] is Emp)
+                {
+                    Emp e = arr[i] as Emp;
                     e.GetEmpDetails();
                 }
-
-                if (obj is Books)
+                if (arr[i] is Books)
                 {
-                    Books bk = obj as Books;
+                    Books bk = arr[i] as Books;
                     bk.GetBookDetails();
-
                 }
-
             }
-
             #endregion
 
+            Console.WriteLine("---------- Stack ----------");
+
+            #region Stack 
+            Stack st = new Stack();
+            st.Push(10);
+            st.Push(20);
+            st.Push(30);
+            st.Push(40);
+
+            int length = st.Count;
+
+            for (int i = 0; i < length; i++)
+            {
+                Console.WriteLine(st.Pop());
+            }
+            #endregion
+
+            Console.WriteLine("---------- Queue ----------");
+
+            #region Queue 
+            Queue qu = new Queue();
+            qu.Enqueue(10);
+            qu.Enqueue(20);
+            qu.Enqueue(30);
+
+            int len = qu.Count;
+            for (int i = 0; i < len; i++)
+            {
+                Console.WriteLine(qu.Dequeue());
+            }
+            #endregion
+
+            Hashtable ht = new Hashtable();
+            ht.Add(1, 10);
+            ht.Add(2, 20);
+            ht.Add(3, 30);
+            ht.Add(4, 40);
+            ht.Add(5, 50);
+            ht.Add(6, 60);
+            ht[4] = 55;
+
+            Console.WriteLine("---------- Hashtable only Value ----------");
+            for (int i = 1; i <= ht.Count; i++)
+            {
+                Console.WriteLine(ht[i]);
+            }
+
+            Console.WriteLine("---------- Key Value using foreach ----------");
+            foreach (var key in ht.Keys)
+            {
+                Console.WriteLine($"Key = {key}, Value: {ht[key]}");
+            }
+
+            Console.WriteLine("---------- Hashtable only Value by foreach ----------");
+            foreach (var val in ht.Values)
+            {
+                Console.WriteLine(val);
+            }
         }
     }
 
