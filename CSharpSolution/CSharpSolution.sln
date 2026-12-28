@@ -31,6 +31,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DLL_File_UseMYAPP", "DLL_Fi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notepad", "Notepad\Notepad.csproj", "{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "11Demo_MultiCastDelegates", "11Demo_MultiCastDelegates\11Demo_MultiCastDelegates.csproj", "{4B120C74-0EAB-4B56-BE4F-315D817549C7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -93,6 +95,10 @@ Global
 		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{78A1E0DD-CDE1-447B-800B-DBE505E1FCF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B120C74-0EAB-4B56-BE4F-315D817549C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B120C74-0EAB-4B56-BE4F-315D817549C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B120C74-0EAB-4B56-BE4F-315D817549C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B120C74-0EAB-4B56-BE4F-315D817549C7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
