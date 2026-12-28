@@ -39,8 +39,7 @@
         public int Marks   // shortcut - propfull + tab
         {
             get { return _Marks; }
-            
-           
+                     
             set
             {
                 _Marks = value;
