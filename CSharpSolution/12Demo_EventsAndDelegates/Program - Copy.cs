@@ -34,7 +34,7 @@
 //        public int Marks   // shortcut - propfull + tab
 //        {
 //            get { return _Marks; }
-            
+
 //            // Event Invoke by setter Method
 //            set
 //            {
