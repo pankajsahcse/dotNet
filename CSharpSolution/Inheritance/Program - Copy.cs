@@ -1,4 +1,4 @@
-﻿// This Concept is Without Virtual : Object Creation and References
+﻿//This Concept is Without Virtual : Object Creation and References
 
 
 //namespace Inheritance
