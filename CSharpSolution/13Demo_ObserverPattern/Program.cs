@@ -17,8 +17,18 @@
 
             channel.UploadVideo("About Observer Design Pattern");
 
+            Console.WriteLine("\n--------------------------\n");
 
+            channel.NewVideoUploaded -= david.ReceiveNotifications;
 
+            Console.WriteLine("David has Unsubscribe the Youtube Channel");
+
+            var tom = new Subscriber("Tom");
+
+            channel.NewVideoUploaded += tom.ReceiveNotifications;
+            channel.NewVideoUploaded += alice.ReceiveNotifications;
+
+            channel.UploadVideo("New Video for Observer Design Pattern");
 
         }
     }
