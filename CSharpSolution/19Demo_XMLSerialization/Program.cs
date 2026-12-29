@@ -68,7 +68,6 @@ namespace _19Demo_XMLSerialization
         private string _Name;
         private string _Address;
 
-        [JsonIgnore]
         public int Id
         {
             get { return _Id; }
