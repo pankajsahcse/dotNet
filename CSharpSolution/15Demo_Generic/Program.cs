@@ -4,6 +4,7 @@
     {
         static void Main(string[] args)
         {
+            #region Swapping without Genric
             int p = 10, q = 20;
 
             CMath cmath = new CMath();
@@ -26,7 +27,10 @@
 
             Console.WriteLine($"Before Swapping : D1 = {d1}, D2 = {d2}");
             cmath.Swap(ref d1, ref d2);
-            Console.WriteLine($"After Swapping : D1 = {d1}, D2 = {d2}");
+            Console.WriteLine($"After Swapping : D1 = {d1}, D2 = {d2}"); 
+            #endregion
+
+
 
         }
     }
