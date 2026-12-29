@@ -51,6 +51,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "19Demo_XMLSerialization", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "20Demo_JSONSerialization", "20Demo_JSONSerialization\20Demo_JSONSerialization.csproj", "{B108499C-EA1F-4801-9373-454D4C2680F4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment_Serialize_2_Objects_and_Deserialize", "Assignment_Serialize_2_Objects_and_Deserialize\Assignment_Serialize_2_Objects_and_Deserialize.csproj", "{5DB00942-E345-48D2-AF21-F795AFF58AF1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -153,6 +155,10 @@ Global
 		{B108499C-EA1F-4801-9373-454D4C2680F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B108499C-EA1F-4801-9373-454D4C2680F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B108499C-EA1F-4801-9373-454D4C2680F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DB00942-E345-48D2-AF21-F795AFF58AF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB00942-E345-48D2-AF21-F795AFF58AF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB00942-E345-48D2-AF21-F795AFF58AF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB00942-E345-48D2-AF21-F795AFF58AF1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
