@@ -68,6 +68,8 @@ namespace _18Demo_BinarySerialization
     {
         private int _Id;
         private string _Name;
+
+        // [NonSerialized]
         private string _Address;
 
         public string Address

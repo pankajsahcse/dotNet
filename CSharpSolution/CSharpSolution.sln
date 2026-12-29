@@ -47,6 +47,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "17Demo_FileIO", "17Demo_Fil
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "18Demo_BinarySerialization", "18Demo_BinarySerialization\18Demo_BinarySerialization.csproj", "{20AC767B-BAFE-4446-A4B1-B50CE298A5DB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "19Demo_XMLSerialization", "19Demo_XMLSerialization\19Demo_XMLSerialization.csproj", "{131BAAD9-4574-461A-B58E-79422803FA8B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -141,6 +143,10 @@ Global
 		{20AC767B-BAFE-4446-A4B1-B50CE298A5DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{20AC767B-BAFE-4446-A4B1-B50CE298A5DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{20AC767B-BAFE-4446-A4B1-B50CE298A5DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{131BAAD9-4574-461A-B58E-79422803FA8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{131BAAD9-4574-461A-B58E-79422803FA8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{131BAAD9-4574-461A-B58E-79422803FA8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{131BAAD9-4574-461A-B58E-79422803FA8B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
