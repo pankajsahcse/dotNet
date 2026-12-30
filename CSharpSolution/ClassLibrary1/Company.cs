@@ -1,4 +1,6 @@
-﻿namespace _24Demo_CompanyAttributeLib
+﻿// This dll file is being used in 25Demo_EmpLib and 26Demo_CustomAttributeUsed
+
+namespace _24Demo_CompanyAttributeLib
 {
     [AttributeUsage(AttributeTargets.Class)]
     public class CompanyAttribute : Attribute

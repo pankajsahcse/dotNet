@@ -1,17 +1,20 @@
-﻿// In this lib I have add 24Demo_CompanyAttributeLib
+﻿// In this lib I have Used : 24Demo_CompanyAttributeLib
 
 using _24Demo_CompanyAttributeLib;
 
 namespace _25Demo_EmpLib
+    
 {
+    
     [Company(CompanyName ="NYC")]
     public class Emp
     {
+        
         private int _Id;
         private string _Name;
         private string _Address;
 
-        [Developer(DeveloperName ="Pankaj")]
+        [Developer(DeveloperName ="Rutuja")]
         public int Id
         {
             get { return _Id; }
