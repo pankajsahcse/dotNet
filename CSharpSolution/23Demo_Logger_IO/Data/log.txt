@@ -1,0 +1,2 @@
+Logged - Delete ops done with Oracle Server at 29-12-2026 23:09:52 
+Logged - Insert ops done with Oracle Server at 29-12-2026 23:10:22 
