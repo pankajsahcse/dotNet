@@ -1,0 +1,1 @@
+CREATE TABLE Empp(idd int,namee varchar(50),addd varchar(20))
